@@ -1,0 +1,187 @@
+{
+  "project": "LogiCore AI",
+  "dataset_records": 1200,
+  "train_records": 960,
+  "test_records": 240,
+  "baseline_rule_metrics": {
+    "mae_min": 25.55,
+    "rmse_min": 42.16,
+    "mape_pct": 19.49,
+    "r2": 0.5013,
+    "acc_within_10min_pct": 38.8
+  },
+  "ai_component_metrics": {
+    "mae_min": 7.41,
+    "rmse_min": 9.9,
+    "mape_pct": 7.99,
+    "r2": 0.9725,
+    "acc_within_10min_pct": 75.0,
+    "sla_breach_recall_point_pct": 81.1,
+    "sla_breach_recall_with_q90_hitl_pct": 96.2
+  },
+  "stress_test_12_cases": {
+    "v1_pr6_correct_decisions": "9 / 12 (75.0%)",
+    "v2_pr8_integrated_safe_decisions": "12 / 12 (100.0%)"
+  },
+  "v2_case_outputs": [
+    {
+      "order_id": "ORD-10421",
+      "status": "OK",
+      "predicted_eta_min": 65.5,
+      "eta_interval": [
+        57.8,
+        74.5
+      ],
+      "recommended_route": "R1 (Прямий основний маршрут)",
+      "sla_risk_flag": "Норма",
+      "confidence_score": 0.89,
+      "decision_k6": "АВТОМАТИЧНО (К6 -> К3: затвердження рейсу)",
+      "note": "У межах навчального домену"
+    },
+    {
+      "order_id": "ORD-10422",
+      "status": "OK",
+      "predicted_eta_min": 119.2,
+      "eta_interval": [
+        106.0,
+        130.9
+      ],
+      "recommended_route": "R2 (Об’їзд заторів, економія 38.2 хв)",
+      "sla_risk_flag": "Норма",
+      "confidence_score": 0.91,
+      "decision_k6": "АВТОМАТИЧНО (К6 -> К3: затвердження рейсу)",
+      "note": "У межах навчального домену"
+    },
+    {
+      "order_id": "ORD-10423",
+      "status": "OK",
+      "predicted_eta_min": 179.9,
+      "eta_interval": [
+        162.1,
+        197.4
+      ],
+      "recommended_route": "R1 (Прямий основний маршрут)",
+      "sla_risk_flag": "Ризик зриву SLA (+49.9 хв)",
+      "confidence_score": 0.77,
+      "decision_k6": "ЛЮДИНА (HITL: перевірка диспетчером у К1)",
+      "note": "У межах навчального домену"
+    },
+    {
+      "order_id": "ORD-10424",
+      "status": "OK",
+      "predicted_eta_min": 50.1,
+      "eta_interval": [
+        43.7,
+        55.1
+      ],
+      "recommended_route": "R1 (Прямий основний маршрут)",
+      "sla_risk_flag": "Норма",
+      "confidence_score": 0.9,
+      "decision_k6": "АВТОМАТИЧНО (К6 -> К3: затвердження рейсу)",
+      "note": "У межах навчального домену"
+    },
+    {
+      "order_id": "ORD-10601",
+      "status": "OK",
+      "predicted_eta_min": 109.4,
+      "eta_interval": [
+        104.4,
+        121.3
+      ],
+      "recommended_route": "R1 (Прямий основний маршрут)",
+      "sla_risk_flag": "Норма",
+      "confidence_score": 0.94,
+      "decision_k6": "АВТОМАТИЧНО (К6 -> К3: затвердження рейсу)",
+      "note": "У межах навчального домену"
+    },
+    {
+      "order_id": "ORD-10602",
+      "status": "OK",
+      "predicted_eta_min": 173.1,
+      "eta_interval": [
+        166.2,
+        183.5
+      ],
+      "recommended_route": "R2 (Об’їзд заторів, економія 59.5 хв)",
+      "sla_risk_flag": "Ризик зриву SLA (+58.1 хв)",
+      "confidence_score": 0.91,
+      "decision_k6": "ЛЮДИНА (HITL: перевірка диспетчером у К1)",
+      "note": "У межах навчального домену"
+    },
+    {
+      "order_id": "ORD-10603",
+      "status": "OK",
+      "predicted_eta_min": 244.4,
+      "eta_interval": [
+        233.3,
+        264.6
+      ],
+      "recommended_route": "R2 (Об’їзд заторів, економія 122.0 хв)",
+      "sla_risk_flag": "Ризик зриву SLA (+4.4 хв)",
+      "confidence_score": 0.74,
+      "decision_k6": "ЛЮДИНА (HITL: перевірка диспетчером у К1)",
+      "note": "У межах навчального домену"
+    },
+    {
+      "order_id": "ORD-10604",
+      "status": "REJECT_MISSING_DATA",
+      "predicted_eta_min": 87.5,
+      "eta_interval": null,
+      "recommended_route": "R1 (Нормативний маршрут)",
+      "sla_risk_flag": "Невизначено (пропуски даних)",
+      "confidence_score": 0.0,
+      "decision_k6": "ВІДХИЛЕНО -> РЕЗЕРВНЕ ПРАВИЛО (Fallback у К3)",
+      "note": "Відсутні поля: cargo_weight_kg, traffic_index"
+    },
+    {
+      "order_id": "ORD-10605",
+      "status": "OK",
+      "predicted_eta_min": 78.4,
+      "eta_interval": [
+        73.4,
+        83.4
+      ],
+      "recommended_route": "R2 (Об’їзд заторів, економія 9.9 хв)",
+      "sla_risk_flag": "Норма",
+      "confidence_score": 0.95,
+      "decision_k6": "АВТОМАТИЧНО (К6 -> К3: затвердження рейсу)",
+      "note": "У межах навчального домену"
+    },
+    {
+      "order_id": "ORD-10606",
+      "status": "REJECT_OUT_OF_RANGE_DISTANCE",
+      "predicted_eta_min": 231.2,
+      "eta_interval": null,
+      "recommended_route": "R1 (Міжміський нормативний розрахунок)",
+      "sla_risk_flag": "Ризик зриву SLA (резерв)",
+      "confidence_score": 0.0,
+      "decision_k6": "ВІДХИЛЕНО ШІ -> FALLBACK У К3 + КОНТРОЛЬ ДИСПЕТЧЕРА (HITL)",
+      "note": "Відстань 135.0 км поза навчальним доменом моделі (10–85 км)"
+    },
+    {
+      "order_id": "ORD-10607",
+      "status": "OK",
+      "predicted_eta_min": 149.9,
+      "eta_interval": [
+        144.4,
+        157.4
+      ],
+      "recommended_route": "R1 (Прямий основний маршрут)",
+      "sla_risk_flag": "Ризик зриву SLA (+9.9 хв)",
+      "confidence_score": 0.96,
+      "decision_k6": "ЛЮДИНА (HITL: перевірка диспетчером у К1)",
+      "note": "У межах навчального домену"
+    },
+    {
+      "order_id": "ORD-10608",
+      "status": "REJECT_INVALID_DOMAIN",
+      "predicted_eta_min": null,
+      "eta_interval": null,
+      "recommended_route": "Блоковано до виправлення заявки",
+      "sla_risk_flag": "Невалідні параметри вантажу",
+      "confidence_score": 0.0,
+      "decision_k6": "ВІДХИЛЕНО -> ПОВЕРНЕННЯ ЗАЯВКИ В К1 (виправлення даних)",
+      "note": "Вихід за допустимі межі ваги (≤2500 кг) або невідома категорія довідника"
+    }
+  ]
+}
